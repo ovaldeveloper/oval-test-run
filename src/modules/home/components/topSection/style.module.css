@@ -1,0 +1,22 @@
+.topMessagesSection {
+    background: url("../../../../../public/images/svg/abstract/abstract-primary.svg") no-repeat, white;
+    background-position: right 3% top 10%;
+    
+}
+.topMessage {
+    background: #DDECFF;
+    border: 1px solid #A5C2E6;
+    box-shadow: 0px 2.91302px 50.9779px 14.5651px rgba(0, 95, 214, 0.2);
+    border-radius: 14.5651px;
+}
+
+.topMessage::before {
+    content: '';
+    position: absolute;
+    bottom: 2rem;
+    z-index: -1;
+    left: -2rem;
+    width: 50px;
+    height: 50px;
+    background: url("../../../../../public/images/svg/abstract/abstract-secondary.svg") no-repeat;
+}

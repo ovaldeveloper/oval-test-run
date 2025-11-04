@@ -1,0 +1,13 @@
+.bg {
+    background: url("../../../public/images/png/bg.webp") no-repeat, #13529F;
+    background-position: center right;
+    background-size: contain;
+}
+
+@media screen and (max-width: 768px) {
+    .bg {
+        background: url("../../../public/images/png/bg-sm.webp") no-repeat, #13529F;
+        background-position: bottom center;
+        background-size: cover;
+    }
+}

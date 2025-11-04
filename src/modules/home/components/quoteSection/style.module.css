@@ -1,0 +1,5 @@
+.quoteSection {
+    background: url("../../../../../public/images/png/home/home_quote.png") no-repeat, var(--color-default);
+    background-size: cover;
+    background-position: center;
+}

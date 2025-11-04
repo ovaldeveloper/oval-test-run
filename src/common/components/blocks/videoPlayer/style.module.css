@@ -1,0 +1,18 @@
+.cardImage {
+    position: relative;
+}
+
+.cardImage video {
+    border-radius: 20px;
+}
+/* .cardImage::after {
+    content: "";
+    width: 100%;
+    height: 100%;
+    position: absolute;
+    top: 0;
+    left: 0;
+    background: linear-gradient(1.89deg, #13529f72 3.99%, rgba(19, 82, 159, 0.001) 98.45%);
+    background-blend-mode: multiply;
+    border-radius: 10px;
+} */

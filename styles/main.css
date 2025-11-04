@@ -1,0 +1,66 @@
+input:-webkit-autofill,
+input:-webkit-autofill:hover,
+input:-webkit-autofill:focus,
+input:-webkit-autofill:active {
+    transition: background-color 5000s ease-in-out 0s;
+}
+
+input:-webkit-autofill {
+    -webkit-text-fill-color: white !important;
+}
+
+.navigation svg path {
+    stroke: #130F26 !important;
+}
+
+.navigation .active svg path {
+    stroke: var(--color-primary) !important;
+}
+
+.navigation a {
+    position: relative;
+}
+
+.navigation a.active::after {
+    content: "";
+    width: 70%;
+    height: 4px;
+    background: var(--color-secondary);
+    margin: auto;
+    position: absolute;
+    bottom: 0;
+
+}
+
+.navigation .disabled {
+    color: #D4D4D4 !important;
+}
+
+.navigation .disabled svg path {
+    stroke: #D4D4D4 !important;
+}
+
+.play-icon.remove-icon {
+    display: none;
+}
+
+/* Spinner */
+#nprogress .bar {
+    background: var(--color-secondary) !important;
+}
+
+#nprogress .peg {
+    box-shadow: 0 0 10px var(--color-secondary), 0 0 5px var(--color-secondary);
+}
+
+#nprogress .spinner .spinner-icon {
+    border-top-color: var(--color-secondary);
+    border-left-color: var(--color-secondary);
+}
+
+
+.menuBox {
+    background: #FFFFFF;
+    box-shadow: 0px 4px 50px rgba(0, 0, 0, 0.25);
+    border-radius: 10px;
+}

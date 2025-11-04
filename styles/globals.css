@@ -1,0 +1,96 @@
+/* Launchpad Default Settings */
+
+:root {
+    /*Default  Color */
+    --color-default: #1E2329;
+    --color-primary: #13529F;
+    --color-secondary: #E8B331;
+}
+
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+      @font-face {
+        font-family: Brice;
+        src: url("./fonts/Brice/Brice-Bold.ttf");
+        font-weight: 700;
+    }
+
+    @font-face {
+        font-family: Raleway;
+        src: url("./fonts/Raleway/Raleway-Regular.ttf");
+        font-weight: 400;
+    }
+
+    @font-face {
+        font-family: Raleway;
+        src: url("./fonts/Raleway/Raleway-Medium.ttf");
+        font-weight: 500;
+    }
+
+    @font-face {
+        font-family: Raleway;
+        src: url("./fonts/Raleway/Raleway-SemiBold.ttf");
+        font-weight: 600;
+    }
+
+    @font-face {
+        font-family: Raleway;
+        src: url("./fonts/Raleway/Raleway-Bold.ttf");
+        font-weight: 700;
+    }
+
+    @font-face {
+        font-family: Raleway;
+        src: url("./fonts/Raleway/Raleway-ExtraBold.ttf");
+        font-weight: 800;
+    }
+
+    @font-face {
+        font-family: Open Sans;
+        src: url("./fonts/open_sans/OpenSans-Regular.ttf");
+        font-weight: 400;
+    }
+
+    @font-face {
+        font-family: Open Sans;
+        src: url("./fonts/open_sans/OpenSans-Light.ttf");
+        font-weight: 300;
+    }
+
+    @font-face {
+        font-family: Open Sans;
+        src: url("./fonts/open_sans/OpenSans-Medium.ttf");
+        font-weight: 500;
+    }
+
+    @font-face {
+        font-family: Open Sans;
+        src: url("./fonts/open_sans/OpenSans-SemiBold.ttf");
+        font-weight: 600;
+    }
+
+    @font-face {
+        font-family: Open Sans;
+        src: url("./fonts/open_sans/OpenSans-Bold.ttf");
+        font-weight: 700;
+    }
+
+    @font-face {
+        font-family: Open Sans;
+        src: url("./fonts/open_sans/OpenSans-ExtraBold.ttf");
+        font-weight: 800;
+    }
+
+    h1 {
+        @apply text-2xl;
+    }
+
+    h2 {
+        @apply text-xl;
+    }
+}
+
+@import "./main.css";

@@ -1,0 +1,27 @@
+/* Input field custom */
+.inputField input {
+    border: 1px solid #0E468C;
+    background-color: #0E468C;
+}
+
+.inputField input:focus {
+    border: 1px solid #A5C2E6;
+}
+
+.inputField input:placeholder-shown+.inputLabel {
+    opacity: 0;
+    transform: translateY(1rem);
+}
+
+.inputField .inputLabel {
+    color: var(--color-secondary);
+    position: absolute;
+    padding: 2px 5px;
+    top: -11px;
+    left: 24px;
+    pointer-events: none;
+    background-color: var(--color-primary);
+    opacity: 1;
+    transform: translateY(0);
+    transition: all 0.2s ease-out;
+}
